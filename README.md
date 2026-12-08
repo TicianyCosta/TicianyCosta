@@ -39,7 +39,7 @@ Sou profissional **júnior em Cibersegurança**, com base em **Cloud Computing (
 
 - 🎯 **Foco atual:** SOC, Ethical Hacking e Pentest
 - 🔬 **Como aprendo:** labs, simulações práticas e certificações
-- 🔭 **Objetivo futuro:** Perícia Forense Digital
+- 🔭 **Objetivo futuro:** Pentest Senior
 - 🤝 **Busco:** Analista de Segurança Jr · Analista SOC Jr (N1) · Pentest Jr · Analista de Monitoramento Jr
 
 <br>
@@ -117,7 +117,7 @@ flowchart LR
     B --> C["🔍 Varredura e Enumeração"]
     C --> D["🚨 SOC e Monitoramento"]
     C --> E["⚔️ Pentest"]
-    D --> F["🔬 Forense Digital"]
+    D --> F["🥸 Pentest Senior"]
     E --> F
 ```
 
