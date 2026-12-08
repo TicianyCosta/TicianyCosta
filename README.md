@@ -4,7 +4,7 @@
 
 ## 👩‍💻 Sobre Mim
 
-Júnior em **Cibersegurança**, com base em **AWS**, aprendendo na prática **varredura, enumeração e monitoramento**.
+Engenheira de Software, Júnior em **Cibersegurança**, com base em **AWS**, aprendendo na prática sobre o universo da Cyber Security.
 
 - 🤝 **Busco:** Analista SOC Jr · Pentest Jr · Analista de Segurança ou Monitoramento Jr
 - 🎯 **Objetivo final:** Pentester Sênior
