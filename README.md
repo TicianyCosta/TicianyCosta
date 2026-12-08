@@ -9,13 +9,6 @@ Engenheira de Software, Júnior em **Cibersegurança**, com base em **AWS**, apr
 - 🤝 **Busco:** Analista SOC Jr · Pentest Jr · Analista de Segurança ou Monitoramento Jr
 - 🎯 **Objetivo final:** Pentester Sênior
 
-## 🧪 Laboratórios
-
-| 🔍 Varredura e Enumeração | 🕵️ OSINT | 🚨 SOC | 💥 Exploração |
-|:--:|:--:|:--:|:--:|
-| Nmap · DNSenum | Maltego · Recon-ng | Wazuh | Metasploit |
-| 🟡 Em estudo | 🟡 Em estudo | 🟡 Em estudo | 🟡 Em estudo |
-
 ## 🟩 HackTheBox Academy
 
 <div align="center">
