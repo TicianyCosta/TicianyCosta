@@ -1,13 +1,25 @@
 <div align="center">
-  <img src="perfil.svg" width="100%" alt="Ticiany Costa, Cybersecurity Júnior. Objetivo final: Pentester Sênior. Ferramentas: Nmap, DNSenum, Metasploit, Maltego, Recon-ng, SOC, Wazuh, Resposta a Incidentes, Linux CLI, Nano, OpenSSH, AWS IAM, Python, SQL, Git e Claude AI como suporte." />
+  <img src="perfil.svg" width="100%" alt="Ticiany Costa, Analista SOC Júnior. Foco em monitoramento, análise de logs e resposta a incidentes. Base em Nmap, Metasploit, Medusa, Linux CLI, OpenSSH, Python, SQL, Git, AWS IAM e Claude AI como apoio." />
 </div>
 
-## 👩‍💻 Sobre Mim
+## 👩‍💻 Sobre mim
 
-Engenheira de Software, Júnior em **Cibersegurança**, com base em **AWS**, aprendendo na prática sobre o universo da Cyber Security.
+Sou Engenheira de Software começando em cibersegurança, com foco em SOC, monitoramento e análise de logs. Tenho base em AWS e gosto de investigar o que os registros contam: o que foi tentado, de onde veio e como responder.
 
-- 🤝 **Busco:** Analista SOC Jr · Pentest Jr · Analista de Segurança ou Monitoramento Jr
-- 🎯 **Objetivo final:** Pentester Sênior
+- 🛡️ **Foco:** Analista SOC Jr, monitoramento e segurança da informação
+- 🔎 **Como trabalho:** investigo, priorizo por criticidade e documento cada passo
+- 📈 **Evoluindo para:** detecção, resposta a incidentes e forense digital
+
+## 🧪 Laboratórios
+
+Tudo em ambiente próprio e isolado. Cada repositório tem o passo a passo, as evidências e as recomendações de defesa.
+
+- 🛡️ **[Análise de logs SSH](https://github.com/TicianyCosta/home-lab-ciberseguranca):** simulei tentativas de login por força bruta e investiguei os registros do Linux com journalctl e grep. Montei o relatório do incidente e relacionei ao MITRE ATT&CK (T1110).
+- 🔎 **[Enumeração com Nmap](https://github.com/TicianyCosta/lab-nmap-metasploitable):** mapeei portas, serviços e versões de um alvo e apontei o que estava exposto.
+- 🔑 **[Força bruta em SMB e FTP](https://github.com/TicianyCosta/desafio-dio-medusa-bruteforce):** mostrei como uma senha padrão abre acesso administrativo e o que fazer para evitar isso.
+- 🚨 **[DoS no RDP (MS12-020)](https://github.com/TicianyCosta/lab_ataque_dos_rdp_windows_xp):** estudei o impacto de um serviço desatualizado e as medidas que evitam a parada.
+
+Os laboratórios ofensivos estão aqui por um motivo: entender o ataque para saber detectar e defender.
 
 ## 🟩 HackTheBox Academy
 
@@ -43,30 +55,28 @@ Engenheira de Software, Júnior em **Cibersegurança**, com base em **AWS**, apr
 <details>
 <summary><b>📂 Mais formações (clique para expandir)</b></summary>
 
-**🎓 Formações e simulações**
+**🛡️ Segurança e resposta a incidentes**
 - Cyber Academy 2025, 40h (Laboratório de Segurança Cibernética FEBRABAN)
 - Cybersecurity Job Simulation: Resposta a Incidentes (Datacom / Forage)
-- Cybersecurity Job Simulation: Análise de Dados (Mastercard / Forage)
 - Cybersecurity Job Simulation (New York Jobs CEO Council / Forage)
-- Fundamentos do Linux (HackTheBox)
-
-**⚔️ Pentest e Segurança Ofensiva**
-- Fundamentos de Testes de Invasão (Pentest)
-- Conceitos e Técnicas de Varredura de Rede
-- Princípios de Enumeração e Exploração de Vulnerabilidades
-- Tópicos em Engenharia Social
-
-**🛡️ Segurança e Análise**
-- Princípios da Cibersegurança
+- Cybersecurity Job Simulation (Mastercard / Forage)
 - Introdução à Coleta e Análise de Segurança Cibernética
+- Princípios da Cibersegurança
 - Introdução à Cibersegurança com o Santander
 
-**🐧 Linux, Redes e Sistemas**
+**🐧 Linux, redes e sistemas**
+- Fundamentos do Linux (HackTheBox)
 - Acesso Remoto a Máquinas Linux
 - Gerenciando Usuários no Linux
 - Manipulando Arquivos no Linux
 - Fundamentos de Redes de Computadores
 - Conceitos e Práticas de Sistemas Operacionais e Máquinas Virtuais
+
+**🔎 Para entender o ataque**
+- Fundamentos de Testes de Invasão (Pentest)
+- Conceitos e Técnicas de Varredura de Rede
+- Princípios de Enumeração e Exploração de Vulnerabilidades
+- Tópicos em Engenharia Social
 
 </details>
 
