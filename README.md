@@ -1,91 +1,81 @@
-<div align="center">
-  <img src="perfil.svg" width="100%" alt="Ticiany Costa, Analista SOC Júnior. Foco em monitoramento, análise de logs e resposta a incidentes. Base em Nmap, Metasploit, Medusa, Linux CLI, OpenSSH, Python, SQL, Git, AWS IAM e Claude AI como apoio." />
-</div>
+```console
+ticiany@homelab:~$ cat incidente-ssh.txt
 
-## 👩‍💻 Sobre mim
+04/12/2026
+17:56:49  login aceito     kali
+17:58:02  senha incorreta  vboxuser
+17:58:07  senha incorreta  vboxuser
+17:58:11  senha incorreta  vboxuser
+17:58:13  conexão encerrada
 
-Sou Engenheira de Software começando em cibersegurança, com foco em SOC, monitoramento e análise de logs. Tenho base em AWS e gosto de investigar o que os registros contam: o que foi tentado, de onde veio e como responder.
+origem    mesmo IP interno nas 3 falhas
+padrão    T1110, força bruta
+veredito  era eu, testando meu lab
+```
 
-- 🛡️ **Foco:** Analista SOC Jr, monitoramento e segurança da informação
-- 🔎 **Como trabalho:** investigo, priorizo por criticidade e documento cada passo
-- 📈 **Evoluindo para:** detecção, resposta a incidentes e forense digital
+**Ticiany Costa**, Pará. Engenharia de Software, indo para SOC.<br>
+Ataco minhas próprias máquinas virtuais e depois leio os logs para ver o que ficou registrado.
 
-## 🧪 Laboratórios
+### `~/labs`
 
-Tudo em ambiente próprio e isolado. Cada repositório tem o passo a passo, as evidências e as recomendações de defesa.
+| repo | o que aconteceu |
+|:--|:--|
+| [`analise-logs-ssh`](https://github.com/TicianyCosta/home-lab-ciberseguranca) | O incidente aí de cima, investigado com `journalctl` e `grep`. |
+| [`nmap`](https://github.com/TicianyCosta/lab-nmap-metasploitable) | 23 portas TCP abertas em um host só. Telnet incluso. |
+| [`brute-force`](https://github.com/TicianyCosta/desafio-dio-medusa-bruteforce) | `msfadmin:msfadmin` abriu o FTP e o `ADMIN$` do SMB. |
+| [`dos-rdp`](https://github.com/TicianyCosta/lab_ataque_dos_rdp_windows_xp) | 210 bytes na porta 3389 e o Windows XP reiniciou. MS12-020. |
+| [`backdoor`](https://github.com/TicianyCosta/estudo-dio-backdoor-em-windows-7) | Conexão reversa no Windows 7: como funciona e como se defender. |
 
-- 🛡️ **[Análise de logs SSH](https://github.com/TicianyCosta/home-lab-ciberseguranca):** simulei tentativas de login por força bruta e investiguei os registros do Linux com journalctl e grep. Montei o relatório do incidente e relacionei ao MITRE ATT&CK (T1110).
-- 🔎 **[Enumeração com Nmap](https://github.com/TicianyCosta/lab-nmap-metasploitable):** mapeei portas, serviços e versões de um alvo e apontei o que estava exposto.
-- 🔑 **[Força bruta em SMB e FTP](https://github.com/TicianyCosta/desafio-dio-medusa-bruteforce):** mostrei como uma senha padrão abre acesso administrativo e o que fazer para evitar isso.
-- 🚨 **[DoS no RDP (MS12-020)](https://github.com/TicianyCosta/lab_ataque_dos_rdp_windows_xp):** estudei o impacto de um serviço desatualizado e as medidas que evitam a parada.
+<sub>Tudo em VM minha, em rede isolada.</sub>
 
-Os laboratórios ofensivos estão aqui por um motivo: entender o ataque para saber detectar e defender.
+### `~/ferramentas`
 
-## 🟩 HackTheBox Academy
+```
+logs       journalctl  grep
+rede       nmap  enum4linux  smbclient
+ataque     metasploit  medusa
+base       linux  openssh  virtualbox  aws iam
+código     python  sql  git
+```
 
-<div align="center">
-  <a href="https://academy.hackthebox.com/achievement/badge/063b46c8-b622-11f1-82d1-bea50ffe6cb4">
-    <img src="https://static.hackthebox.com/academy/badges/19bee749eaa26dce0829ad89ab2b2678/logo.png" alt="Cyber Starter" width="110">
-  </a>
-  <a href="https://academy.hackthebox.com/achievement/badge/fb53eb0f-b15f-11f1-82d1-bea50ffe6cb4">
-    <img src="https://static.hackthebox.com/academy/badges/our-favorite-seabird.png" alt="Linux Fundamentals" width="110">
-  </a>
-  <a href="https://academy.hackthebox.com/achievement/badge/07e6476d-b162-11f1-82d1-bea50ffe6cb4">
-    <img src="https://static.hackthebox.com/academy/badges/academician.png" alt="Academician" width="110">
-  </a>
-  <a href="https://academy.hackthebox.com/achievement/badge/da8c5e20-a8b5-11f1-82d1-bea50ffe6cb4">
-    <img src="https://static.hackthebox.com/academy/badges/philomath.png" alt="Philomath" width="110">
-  </a>
-</div>
+### `~/certificados`
 
-## 📜 Certificações
-
-<div align="center">
-  <a href="https://www.credly.com/badges/b38a5f01-4bd8-4ca2-be8c-8d419bebaaf7/public_url">
-    <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="110">
-  </a>
-  <a href="https://www.credly.com/badges/7dcd25f0-3e99-4f42-aebd-a9465396ae6f/public_url">
-    <img src="https://images.credly.com/size/340x340/images/44e2c252-5d19-4574-9646-005f7225bf53/image.png" alt="AWS re/Start Graduate" width="110">
-  </a>
-  <a href="https://www.credly.com/badges/ae0ca611-b91b-42e3-bc07-1be2645ba8c5/public_url">
-    <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Introduction to Cybersecurity - Cisco" width="110">
-  </a>
-</div>
+[AWS Certified Cloud Practitioner](https://www.credly.com/badges/b38a5f01-4bd8-4ca2-be8c-8d419bebaaf7/public_url)<br>
+[AWS re/Start Graduate](https://www.credly.com/badges/7dcd25f0-3e99-4f42-aebd-a9465396ae6f/public_url)<br>
+[Introduction to Cybersecurity, Cisco](https://www.credly.com/badges/ae0ca611-b91b-42e3-bc07-1be2645ba8c5/public_url)<br>
+HackTheBox Academy: [Linux Fundamentals](https://academy.hackthebox.com/achievement/badge/fb53eb0f-b15f-11f1-82d1-bea50ffe6cb4), [Cyber Starter](https://academy.hackthebox.com/achievement/badge/063b46c8-b622-11f1-82d1-bea50ffe6cb4), [Academician](https://academy.hackthebox.com/achievement/badge/07e6476d-b162-11f1-82d1-bea50ffe6cb4), [Philomath](https://academy.hackthebox.com/achievement/badge/da8c5e20-a8b5-11f1-82d1-bea50ffe6cb4)
 
 <details>
-<summary><b>📂 Mais formações (clique para expandir)</b></summary>
+<summary><code>ls -a</code> (cursos)</summary>
 
-**🛡️ Segurança e resposta a incidentes**
-- Cyber Academy 2025, 40h (Laboratório de Segurança Cibernética FEBRABAN)
-- Cybersecurity Job Simulation: Resposta a Incidentes (Datacom / Forage)
-- Cybersecurity Job Simulation (New York Jobs CEO Council / Forage)
-- Cybersecurity Job Simulation (Mastercard / Forage)
-- Introdução à Coleta e Análise de Segurança Cibernética
-- Princípios da Cibersegurança
-- Introdução à Cibersegurança com o Santander
+```
+segurança/
+  Cyber Academy 2025, 40h (FEBRABAN)
+  Resposta a Incidentes, simulação (Datacom / Forage)
+  Cybersecurity, simulação (NY Jobs CEO Council / Forage)
+  Cybersecurity, simulação (Mastercard / Forage)
+  Introdução à Coleta e Análise de Segurança Cibernética
+  Princípios da Cibersegurança
+  Introdução à Cibersegurança com o Santander
 
-**🐧 Linux, redes e sistemas**
-- Fundamentos do Linux (HackTheBox)
-- Acesso Remoto a Máquinas Linux
-- Gerenciando Usuários no Linux
-- Manipulando Arquivos no Linux
-- Fundamentos de Redes de Computadores
-- Conceitos e Práticas de Sistemas Operacionais e Máquinas Virtuais
+linux-e-redes/
+  Fundamentos do Linux (HackTheBox)
+  Acesso Remoto a Máquinas Linux
+  Gerenciando Usuários no Linux
+  Manipulando Arquivos no Linux
+  Fundamentos de Redes de Computadores
+  Sistemas Operacionais e Máquinas Virtuais
 
-**🔎 Para entender o ataque**
-- Fundamentos de Testes de Invasão (Pentest)
-- Conceitos e Técnicas de Varredura de Rede
-- Princípios de Enumeração e Exploração de Vulnerabilidades
-- Tópicos em Engenharia Social
+ataque/
+  Fundamentos de Testes de Invasão
+  Técnicas de Varredura de Rede
+  Enumeração e Exploração de Vulnerabilidades
+  Tópicos em Engenharia Social
+```
 
 </details>
 
-## 📬 Contato
+### `~/contato`
 
-<div align="center">
-
-**[💼 LinkedIn](https://linkedin.com/in/ticiany-costa)** &nbsp;·&nbsp; **[📧 ticiany.engineer@gmail.com](mailto:ticiany.engineer@gmail.com)**
-
-<sub>⚖️ Testes somente em laboratórios próprios, plataformas de treino ou ambientes autorizados.</sub>
-
-</div>
+[linkedin.com/in/ticiany-costa](https://linkedin.com/in/ticiany-costa)<br>
+[ticiany.engineer@gmail.com](mailto:ticiany.engineer@gmail.com)
